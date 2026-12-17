@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
+<rect width="900" height="600" fill="#d9f3eb"/><circle cx="450" cy="210" r="105" fill="#58d6b0"/>
+<path d="M180 560c25-150 135-220 270-220s245 70 270 220" fill="#17264a"/>
+<circle cx="300" cy="250" r="62" fill="#f3bd91"/><circle cx="600" cy="250" r="62" fill="#c98763"/>
+<path d="M200 560c15-115 65-180 150-195M550 365c85 15 135 80 150 195" stroke="#101a35" stroke-width="18" fill="none"/>
+<text x="450" y="80" text-anchor="middle" font-family="Arial" font-size="34" fill="#17264a">TECH CLUB TEAM</text>
+</svg>
